@@ -25,6 +25,7 @@
 <wl n="com.android.dialer" />
 <wl n="com.android.ext.adservices.api" />
 <wl n="com.android.externalstorage" />
+<wl n="com.android.healthconnect.controller" />
 <wl n="com.android.imsserviceentitlement" />
 <wl n="com.android.inputdevices" />
 <wl n="com.android.internal.display.cutout.emulation.avoidAppsInCutout" />
@@ -101,6 +102,7 @@
 <wl n="com.google.android.apps.youtube.music" />
 <wl n="com.google.android.bluetooth" />
 <wl n="com.google.android.connectivity.resources" />
+<wl n="com.google.android.contactkeys" />
 <wl n="com.google.android.ext.services" />
 <wl n="com.google.android.ext.shared" />
 <wl n="com.google.android.gms" />
@@ -109,6 +111,7 @@
 <wl n="com.google.android.odad" />
 <wl n="com.google.android.safetycore" />
 <wl n="com.google.android.setupwizard" />
+<wl n="com.google.android.verifier" />
 <wl n="com.google.android.wallpaper.effects" />
 <wl n="com.google.android.webview" />
 <wl n="com.google.android.wifi.resources" />

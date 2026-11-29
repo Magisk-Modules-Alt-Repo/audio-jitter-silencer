@@ -1,5 +1,14 @@
 ## Change logs
 
+# v1.0.13
+* Added com.google.android.verifier (Android Developer Verifier) into the whitelist
+* Added com.google.android.contactkeys into the whitelist
+* Disabled the WIFI scan throtling feature for reducing significant jitter
+
+# v1.0.12
+* Added com.android.healthconnect.controller into the whitelist
+* Added com.google.android.verifier into the whitelist
+
 # v1.0.11
 * Added com.google.android.safetycore into the whitelist
 

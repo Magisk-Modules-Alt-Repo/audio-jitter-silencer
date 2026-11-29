@@ -14,12 +14,13 @@ This module behaves as follows:
     <li>disables the adaptive battery drain monitoring feature of the battery manager,</li>
     <li>disables the adaptive connectivity feature of the data network manager,</li>
     <li>disables the WI-FI suspend optimizations feature of the WI-FI network manager,</li>
+    <li>disables the WI-FI scan throtling feature of the WI-FI network manager,</li>
     <li>merges your original Doze white-list "/data/system/deviceidle.xml" (you have made via the app section (the battery usage or battery optimization part) of the Android settings interface) with an audio specific Doze white-list while backing up the original one (so that it can be restored when uninstalling this module).</li>
 </ol>
 <br/>
 <br/>
 
-* This module has been tested on LineageOS and crDroid ROM's, and phh GSI's (11 ~ 14, Qualcomm & MediaTek SoC, and Arm32 & Arm64 combinations). 
+* This module has been tested on LineageOS and crDroid ROM's, and phh GSI's (A11 ~ A16, Qualcomm & MediaTek SoC combinations) and some Tensor devices (A15 ~ A17). 
 <br/><br/>
 
 * Remark: This module merges the above Doze white-list's only once at the first boot after installation, and also restores the backup to its original at the first boot after uninstallation. Please reboot immediately once after this first boot-up because the Device Idle Controller (the Doze battery saver) may fail to load hot "/data/system/deviceidle.xml" shortly after modified by this module. If you modify any battery optimization of  this kind after the installation, the Android system will filter out the white-list merged except existing apps on your device. So you will need manually maintain battery opyimization of new apps, or uninstall (reboot twice immediately) and reinstall this module (reboot once immediately after this reinstallation).
@@ -32,7 +33,6 @@ This module behaves as follows:
 
 ## DISCLAIMER
 
-* I am not responsible for any damage that may occur to your device, so it is your own choice to attempt this module.
-<br/>
+* I am not responsible for any damage that may occur to your device, so it is your own choice whether to attempt this module or not.
 
 ##

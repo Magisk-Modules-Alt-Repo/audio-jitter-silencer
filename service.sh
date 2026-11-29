@@ -21,6 +21,7 @@ function disableBatteryOptimizations()
     settings put secure adaptive_charging_enabled 0
     settings put secure adaptive_connectivity_enabled 0
     settings put global wifi_suspend_optimizations_enabled 0
+    cmd wifi set-scan-throttling-enabled disabled
 }
 
 (((sleep 33; waitBootCompletion; disableBatteryOptimizations)  0<&- &>"/dev/null" &) &)

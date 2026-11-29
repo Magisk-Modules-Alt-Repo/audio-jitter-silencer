@@ -21,6 +21,7 @@ function enableBatteryOptimizations()
     settings delete secure adaptive_charging_enabled
     settings delete secure adaptive_connectivity_enabled
     settings delete global wifi_suspend_optimizations_enabled
+    cmd wifi set-scan-throttling-enabled enabled
 }
 
 function restoreBackupFile()
